@@ -38,7 +38,7 @@ export function NetworkPage() {
     <>
       <Seo
         title="VPN Network — Servers, Locations & Protocols"
-        description="The WHOLNEX VPN network: server locations, VPN protocols, network features such as split tunneling and dedicated IPs, and what affects VPN speed."
+        description="The FluxShield VPN network: server locations, VPN protocols, network features such as split tunneling and dedicated IPs, and what affects VPN speed."
         path="/network"
       />
       <PageHero

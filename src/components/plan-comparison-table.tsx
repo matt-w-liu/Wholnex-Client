@@ -51,7 +51,7 @@ export function PlanComparisonTable({ plans }: PlanComparisonTableProps) {
   return (
     <div className="overflow-x-auto rounded-xl border border-border bg-card" role="region" aria-label="VPN plan comparison" tabIndex={0}>
       <table className="w-full min-w-[720px] border-collapse text-left text-sm">
-        <caption className="sr-only">Comparison of WHOLNEX VPN plan tiers</caption>
+        <caption className="sr-only">Comparison of FluxShield VPN plan tiers</caption>
         <thead>
           <tr className="border-b border-border bg-muted/40">
             <th scope="col" className="w-48 px-5 py-4 font-medium text-muted-foreground">

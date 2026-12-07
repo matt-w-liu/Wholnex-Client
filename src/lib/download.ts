@@ -1,7 +1,7 @@
 import type { DevicePlatform } from '@wholnex/shared';
 
 /**
- * WHOLNEX VPN app downloads.
+ * FluxShield VPN app downloads.
  *
  * Only builds WHOLNEX has actually supplied are listed. The Windows installer was provided as
  * an NSIS setup.exe; its checksum and size below were measured from that file.

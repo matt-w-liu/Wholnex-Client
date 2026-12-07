@@ -117,7 +117,7 @@ export function AboutPage() {
         <SectionHeading
           eyebrow="Our approach to VPN"
           title="How we work with every customer"
-          description="Three principles shape how we build and offer WHOLNEX VPN."
+          description="Three principles shape how we build and offer FluxShield VPN."
         />
         <div className="mt-12 grid gap-5 md:grid-cols-3">
           {APPROACH.map((item) => (

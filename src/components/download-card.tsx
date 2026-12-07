@@ -25,7 +25,7 @@ export function DownloadCard({ className }: { className?: string }) {
     <div className={cn('ring-gradient rounded-2xl bg-card p-6 sm:p-8', className)}>
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <p className="font-mono text-xs uppercase tracking-[0.18em] text-brand">WHOLNEX VPN for {download.label}</p>
+          <p className="font-mono text-xs uppercase tracking-[0.18em] text-brand">FluxShield VPN for {download.label}</p>
           <h2 className="mt-2 font-display text-2xl font-semibold">Download the app</h2>
           <p className="mt-2 max-w-md text-sm text-muted-foreground">{download.requirements}</p>
         </div>

@@ -9,7 +9,7 @@ export function RefundPolicyPage() {
   return (
     <LegalDocument id="refund-policy">
       <h2>Scope</h2>
-      <p>This policy will describe how cancellations and refunds work for WHOLNEX VPN subscriptions.</p>
+      <p>This policy will describe how cancellations and refunds work for FluxShield VPN subscriptions.</p>
 
       <h2>Before you are billed</h2>
       <p>

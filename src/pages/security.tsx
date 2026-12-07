@@ -42,7 +42,7 @@ const PRACTICES = [
   {
     icon: ShieldCheck,
     title: 'Verify what you install',
-    text: 'Download WHOLNEX VPN only from this website and compare the SHA-256 checksum on the Download page before installing.',
+    text: 'Download FluxShield VPN only from this website and compare the SHA-256 checksum on the Download page before installing.',
   },
   {
     icon: Wifi,

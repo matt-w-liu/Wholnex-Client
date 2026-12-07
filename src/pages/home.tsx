@@ -92,8 +92,8 @@ export function HomePage() {
   return (
     <>
       <Seo
-        title="WHOLNEX VPN | Secure, Private Internet Connections"
-        description="WHOLNEX VPN encrypts your internet connection to protect your privacy on public Wi-Fi and at home. Download the WHOLNEX VPN app for Windows and explore plans for individuals and teams."
+        title="FluxShield VPN | Secure, Private Internet Connections"
+        description="FluxShield VPN encrypts your internet connection to protect your privacy on public Wi-Fi and at home. Download the FluxShield VPN app for Windows and explore plans for individuals and teams."
         path="/"
       />
 
@@ -119,7 +119,7 @@ export function HomePage() {
               Virtual private network
             </p>
             <h1 className="mt-6 max-w-3xl text-balance font-display text-4xl font-semibold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl xl:text-[4.25rem]">
-              Browse privately with <span className="text-gradient">WHOLNEX VPN</span>
+              Browse privately with <span className="text-gradient">FluxShield VPN</span>
             </h1>
             <p className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-slate-300">
               Encrypt your internet connection, protect yourself on public Wi-Fi, and keep your browsing private — at
@@ -201,7 +201,7 @@ export function HomePage() {
       <section className="container-page py-20 sm:py-28">
         <SectionHeading
           eyebrow="Apps"
-          title="Get the WHOLNEX VPN app"
+          title="Get the FluxShield VPN app"
           description="The app is available for Windows today. Need it on another device? Let us know through the contact form."
           actions={
             <Button asChild>
@@ -312,7 +312,7 @@ export function HomePage() {
         <SectionHeading
           eyebrow="Getting started"
           title="Connected in four steps"
-          description="Here is how to get going with WHOLNEX VPN on Windows."
+          description="Here is how to get going with FluxShield VPN on Windows."
         />
         <WorkflowSteps className="mt-12" />
         <Button className="mt-12" size="lg" asChild>

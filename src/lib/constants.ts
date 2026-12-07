@@ -81,7 +81,7 @@ export const FOOTER_LINKS: { title: string; links: NavLink[] }[] = [
   {
     title: 'Services',
     links: [
-      { label: 'WHOLNEX VPN', href: '/vpn' },
+      { label: 'FluxShield VPN', href: '/vpn' },
       { label: 'VPN Plans', href: '/pricing' },
       { label: 'Download', href: '/download' },
       { label: 'Network', href: '/network' },

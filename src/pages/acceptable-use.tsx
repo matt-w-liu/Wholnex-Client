@@ -43,7 +43,7 @@ export function AcceptableUsePage() {
 
       <h2>Reporting abuse</h2>
       <p>
-        To report abuse originating from WHOLNEX VPN servers, <Link to="/contact?category=technical-support">contact us</Link>{' '}
+        To report abuse originating from FluxShield VPN servers, <Link to="/contact?category=technical-support">contact us</Link>{' '}
         with as much detail as possible, including IP addresses, timestamps, and logs.
       </p>
 

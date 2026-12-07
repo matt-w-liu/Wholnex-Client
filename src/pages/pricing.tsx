@@ -25,7 +25,7 @@ export function PricingPage() {
     <>
       <Seo
         title="VPN Plans & Pricing"
-        description="Compare WHOLNEX VPN plans — Personal, Plus, Team, and Business — and request plan details and pricing for yourself or your organization."
+        description="Compare FluxShield VPN plans — Personal, Plus, Team, and Business — and request plan details and pricing for yourself or your organization."
         path="/pricing"
       />
       <PageHero

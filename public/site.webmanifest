@@ -1,7 +1,7 @@
 {
-  "name": "WHOLNEX VPN",
+  "name": "FluxShield VPN",
   "short_name": "WHOLNEX",
-  "description": "Secure, private internet connections with WHOLNEX VPN.",
+  "description": "Secure, private internet connections with FluxShield VPN.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#080F1F",

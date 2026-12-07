@@ -11,7 +11,7 @@ export function TermsPage() {
     <LegalDocument id="terms">
       <h2>1. Agreement</h2>
       <p>
-        These Terms of Service govern your use of the website at {COMPANY.url}, the WHOLNEX VPN app, and the virtual
+        These Terms of Service govern your use of the website at {COMPANY.url}, the FluxShield VPN app, and the virtual
         private network (VPN) services provided by {COMPANY.name}, {COMPANY_ADDRESS_LINE} (“WHOLNEX”). By using the
         website, the app, or the services you agree to these terms.
       </p>

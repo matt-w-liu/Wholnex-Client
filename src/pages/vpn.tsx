@@ -62,12 +62,12 @@ export function VpnPage() {
   return (
     <>
       <Seo
-        title="How a VPN Works — WHOLNEX VPN"
+        title="How a VPN Works — FluxShield VPN"
         description="Learn how a VPN works: encrypted tunnels, VPN servers, protocols like WireGuard and OpenVPN, what a VPN protects, and how it compares to a proxy."
         path="/vpn"
       />
       <PageHero
-        eyebrow="WHOLNEX VPN"
+        eyebrow="FluxShield VPN"
         breadcrumbs={[{ name: 'VPN', path: '/vpn' }]}
         title="How a VPN keeps your connection private"
         description="A virtual private network creates an encrypted tunnel between your device and a VPN server. Here is what happens when you connect — and what that does and does not protect."
@@ -220,7 +220,7 @@ export function VpnPage() {
       <section className="container-page pb-4">
         <div className="flex flex-col items-start gap-5 rounded-2xl border border-border bg-card p-8 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <h2 className="font-display text-xl font-semibold">Where can I use WHOLNEX VPN?</h2>
+            <h2 className="font-display text-xl font-semibold">Where can I use FluxShield VPN?</h2>
             <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
               Remote work, public Wi-Fi, travel, and everyday privacy — see the situations where a VPN helps most.
             </p>

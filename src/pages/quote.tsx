@@ -19,7 +19,7 @@ export function QuotePage() {
     <>
       <Seo
         title="Request a VPN Plan"
-        description="Request a WHOLNEX VPN plan for yourself or your team. Tell us how many users and which devices you need, and WHOLNEX will confirm plan details and pricing in writing."
+        description="Request a FluxShield VPN plan for yourself or your team. Tell us how many users and which devices you need, and WHOLNEX will confirm plan details and pricing in writing."
         path="/quote"
       />
       <PageHero

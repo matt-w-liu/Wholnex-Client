@@ -13,7 +13,7 @@ interface CtaBandProps {
 /** Closing call-to-action band on an always-dark surface. */
 export function CtaBand({
   title = 'Ready to browse more privately?',
-  description = 'Download WHOLNEX VPN for Windows, or tell us what you and your team need and we will confirm plan details and pricing in writing.',
+  description = 'Download FluxShield VPN for Windows, or tell us what you and your team need and we will confirm plan details and pricing in writing.',
   primary = { label: 'Download for Windows', href: '/download' },
   secondary = { label: 'View VPN Plans', href: '/pricing' },
 }: CtaBandProps) {

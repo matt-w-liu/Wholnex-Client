@@ -12,16 +12,16 @@ export function DownloadPage() {
   return (
     <>
       <Seo
-        title="Download WHOLNEX VPN for Windows"
-        description="Download the WHOLNEX VPN app for Windows. Includes the installer size and SHA-256 checksum so you can verify your download."
+        title="Download FluxShield VPN for Windows"
+        description="Download the FluxShield VPN app for Windows. Includes the installer size and SHA-256 checksum so you can verify your download."
         path="/download"
       />
       <PageHero
         size="compact"
         eyebrow="Download"
         breadcrumbs={[{ name: 'Download', path: '/download' }]}
-        title="Get WHOLNEX VPN"
-        description="Install the app on your Windows PC to start using WHOLNEX VPN."
+        title="Get FluxShield VPN"
+        description="Install the app on your Windows PC to start using FluxShield VPN."
       />
 
       <section className="container-page grid gap-10 py-14 sm:py-20 lg:grid-cols-[1.3fr_1fr]">
@@ -64,7 +64,7 @@ export function DownloadPage() {
           <SectionHeading
             eyebrow="Platforms"
             title="Available devices"
-            description="WHOLNEX VPN is available for Windows today. Want it on another device? Let us know."
+            description="FluxShield VPN is available for Windows today. Want it on another device? Let us know."
             actions={
               <Button variant="outline" asChild>
                 <Link to="/contact?category=general">Request a platform</Link>

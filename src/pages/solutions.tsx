@@ -16,7 +16,7 @@ export function SolutionsPage() {
     <>
       <Seo
         title="VPN Use Cases — Public Wi-Fi, Remote Work, Travel & Privacy"
-        description="How WHOLNEX VPN helps on public Wi-Fi, for remote work and travel, for everyday online privacy, and for giving teams secure, encrypted connections."
+        description="How FluxShield VPN helps on public Wi-Fi, for remote work and travel, for everyday online privacy, and for giving teams secure, encrypted connections."
         path="/solutions"
       />
       <PageHero
@@ -62,7 +62,7 @@ export function SolutionsPage() {
         <div className="container-page">
           <SectionHeading
             eyebrow="All use cases"
-            title="How WHOLNEX VPN fits in"
+            title="How FluxShield VPN fits in"
             description="Each card links to the plan request form with that use preselected."
           />
           <div className="mt-12 grid gap-5 lg:grid-cols-2">

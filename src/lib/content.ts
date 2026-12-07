@@ -99,7 +99,7 @@ export const USE_CASES: UseCase[] = [
 export const GETTING_STARTED_STEPS = [
   {
     title: 'Download the app',
-    description: 'Get the WHOLNEX VPN installer for Windows from the download page.',
+    description: 'Get the FluxShield VPN installer for Windows from the download page.',
   },
   {
     title: 'Install it',
@@ -162,7 +162,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         question: 'Which devices are supported?',
         answer:
-          'The WHOLNEX VPN app is currently available for Windows. Other platforms are not yet available; if you need one, let us know through the contact form so we can tell you when that changes.',
+          'The FluxShield VPN app is currently available for Windows. Other platforms are not yet available; if you need one, let us know through the contact form so we can tell you when that changes.',
       },
       {
         question: 'How do I install the app?',
@@ -202,7 +202,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
     title: 'Plans, billing & support',
     items: [
       {
-        question: 'How much does WHOLNEX VPN cost?',
+        question: 'How much does FluxShield VPN cost?',
         answer:
           'WHOLNEX has not yet published plan prices on this website. Choose a plan on the Pricing page to request details, and WHOLNEX will confirm the price and billing period with you in writing. Nothing on this website creates a purchase or a charge.',
       },
@@ -233,7 +233,7 @@ export const HOME_FAQS: FaqItem[] = [
   'What does a VPN not protect me from?',
   'Which devices are supported?',
   'Does WHOLNEX keep logs?',
-  'How much does WHOLNEX VPN cost?',
+  'How much does FluxShield VPN cost?',
 ].map((q) => ALL_FAQS.find((item) => item.question === q)!);
 
 export const BILLING_FAQS: FaqItem[] = FAQ_GROUPS.find((group) => group.id === 'billing-support')!.items;
