@@ -78,7 +78,7 @@ function AppRoutes() {
           <Route path="reset-password" element={<ResetPasswordPage />} />
           <Route path="reset-password/:token" element={<ResetPasswordPage />} />
           <Route path="vpn/privacy" element={<PrivacyPage />} />
-          <Route path="terms" element={<TermsPage />} />
+          <Route path="vpn/terms" element={<TermsPage />} />
           <Route path="acceptable-use" element={<AcceptableUsePage />} />
           <Route path="refund-policy" element={<RefundPolicyPage />} />
           <Route path="cookies" element={<CookiesPage />} />
@@ -86,7 +86,8 @@ function AppRoutes() {
           <Route path="unauthorized" element={<UnauthorizedPage />} />
 
           {/* Legacy routes from previous site builds */}
-          <Route path="website-terms" element={<Navigate to="/terms" replace />} />
+          <Route path="website-terms" element={<Navigate to="/vpn/terms" replace />} />
+          <Route path="terms" element={<Navigate to="/vpn/terms" replace />} />
           <Route path="privacy" element={<Navigate to="/vpn/privacy" replace />} />
           <Route path="vps-hosting" element={<Navigate to="/vpn" replace />} />
           <Route path="infrastructure" element={<Navigate to="/network" replace />} />

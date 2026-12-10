@@ -34,10 +34,11 @@ export const LEGAL_DOCUMENTS: Record<LegalDocumentId, LegalDocumentMeta> = {
   },
   terms: {
     id: 'terms',
-    title: 'Terms of Service',
-    path: '/terms',
-    description: 'Terms governing use of the WHOLNEX website, the FluxShield VPN app, and FluxShield VPN services.',
-    status: 'draft',
+    title: 'Terms & Conditions',
+    path: '/vpn/terms',
+    description: 'Terms and Conditions governing your use of FluxShield VPN services and associated websites.',
+    status: 'approved',
+    effectiveDate: '2026-12-09',
   },
   'acceptable-use': {
     id: 'acceptable-use',

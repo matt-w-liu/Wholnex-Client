@@ -149,7 +149,7 @@ export function RegisterPage() {
                       <div className="space-y-1 leading-none">
                         <FormLabel className="font-normal">
                           I agree to the{' '}
-                          <Link to="/terms" className="text-brand hover:underline">
+                          <Link to="/vpn/terms" className="text-brand hover:underline">
                             Terms of Service
                           </Link>{' '}
                           and{' '}
